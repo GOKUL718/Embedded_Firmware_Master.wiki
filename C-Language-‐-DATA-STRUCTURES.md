@@ -1,5 +1,3 @@
-# DATA STRUCTURES 
-
 ### 1️⃣ BASIC DATA STRUCTURES (FOUNDATION)
 **1. Arrays**
 * 1D Array
