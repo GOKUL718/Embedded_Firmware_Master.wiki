@@ -49,7 +49,7 @@
 
 ### 4️⃣ OPERATORS
 **Arithmetic**
-* + - * / %
+* '+' '-' '*' '/' '%'
 
 **Relational & Logical**
 * < > <= >= == !=
