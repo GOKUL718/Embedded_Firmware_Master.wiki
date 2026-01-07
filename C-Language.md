@@ -1,5 +1,3 @@
-# C Language (Embedded)
-
 ### 1️⃣ C FUNDAMENTALS
 **Program Structure**
 * Structure of a C program
