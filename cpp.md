@@ -104,7 +104,7 @@
 
 **Arithmetic**
 
-* + - * / %
+* '+' '-' '*' '/' '%'
 
 **Relational & Logical**
 
