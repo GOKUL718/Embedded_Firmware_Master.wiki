@@ -9,6 +9,16 @@ Covers Makefile fundamentals, cross-compilation, and mixed C/C++ builds.
 - C and C++ Integration
 - Cross Compilation
 
+Source (.c / .cpp)
+   ↓
+Preprocessing
+   ↓
+Compilation
+   ↓
+Assembly
+   ↓
+Linking
+
 
 ### 1️⃣ BUILD SYSTEM FUNDAMENTALS
 
