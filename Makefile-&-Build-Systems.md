@@ -9,6 +9,7 @@ Covers Makefile fundamentals, cross-compilation, and mixed C/C++ builds.
 - C and C++ Integration
 - Cross Compilation
 
+----------------------------------------------------------------------------------
 Source (.c / .cpp)
    ↓
 Preprocessing
@@ -18,6 +19,190 @@ Compilation
 Assembly
    ↓
 Linking
+
+
+1️⃣ Macro Expansion
+
+What happens
+
+Replaces macros with their actual values or code
+
+Directives involved
+
+#define
+
+#undef
+
+Examples
+
+#define MAX 10
+#define SQR(x) ((x)*(x))
+
+
+After preprocessing:
+
+int a = 10;
+int b = ((5)*(5));
+
+
+⚠️ No type checking
+⚠️ Can cause side effects if not careful
+
+2️⃣ Header File Inclusion
+
+What happens
+
+Replaces #include with the actual contents of the header file
+
+Directives
+
+#include <stdio.h> → system header
+
+#include "myfile.h" → user header
+
+Process
+
+Textual copy-paste
+
+Happens recursively
+
+Header Guards
+
+#ifndef MYFILE_H
+#define MYFILE_H
+// declarations
+#endif
+
+
+Prevents multiple inclusion
+
+3️⃣ Conditional Compilation
+
+What happens
+
+Includes or excludes code based on conditions
+
+Directives
+
+#if
+
+#ifdef
+
+#ifndef
+
+#elif
+
+#else
+
+#endif
+
+Use cases
+
+Platform-specific code
+
+Debug builds
+
+Feature toggles
+
+#ifdef DEBUG
+printf("Debug mode\n");
+#endif
+
+4️⃣ Macro Arguments & Replacement Rules
+
+Function-like macros
+
+#define ADD(a,b) ((a)+(b))
+
+
+Token Pasting
+
+#define JOIN(a,b) a##b
+
+
+Stringizing
+
+#define STR(x) #x
+
+5️⃣ Predefined Macros
+
+Common predefined macros
+
+__FILE__
+
+__LINE__
+
+__DATE__
+
+__TIME__
+
+__func__
+
+__STDC__
+
+Used for:
+
+Debugging
+
+Logging
+
+Diagnostics
+
+6️⃣ Comment Removal
+
+What happens
+
+All comments are removed
+
+// single line
+/* multi line */
+
+
+After preprocessing → gone
+
+7️⃣ Line Control Directives
+
+Directive
+
+#line
+
+Purpose
+
+Changes line numbers and file names
+
+Used by compilers & debuggers
+
+#line 100 "generated.c"
+
+8️⃣ Trigraphs & Digraphs (Advanced / Legacy)
+
+Purpose
+
+Represent characters not available on some keyboards
+
+Example
+
+??=   →   #
+
+
+⚠️ Rarely used today
+⚠️ Mostly historical
+
+9️⃣ Include Search Path Resolution
+
+Order
+
+Current directory (for "file.h")
+
+Include paths (-I)
+
+System directories
+
+Example:
+
+gcc -I./include main.c
+
+-----------------------------------------------------------------------------------
 
 
 ### 1️⃣ BUILD SYSTEM FUNDAMENTALS
