@@ -5,8 +5,8 @@ This wiki contains structured documentation for becoming a professional embedded
 ## Learning Areas
 - C Language (Embedded focused)
 - C++
-- Embedded C
 - Makefile & Build Systems
+- Embedded C
 - Linux Internals
 - Linux Device Drivers
 - BSP (Board Support Package)
